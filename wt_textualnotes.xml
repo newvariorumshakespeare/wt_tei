@@ -6466,14 +6466,13 @@
         <note type="textual" xml:id="tn_526-01" target="#tln_1536">
             <label>1536</label>
             <app><lem>for</lem>] <appPart><rdgDesc><hi rend="italic">Om.</hi></rdgDesc>
-                    <wit><siglum rend="smcaps">rowe2</siglum>&sigrange;<siglum rend="smcaps"
-                            >pope2</siglum>, <siglum rend="smcaps"
-                >han</siglum></wit></appPart></app>
+                    <wit><siglum rend="smcaps">rowe2</siglum>&sigrange;
+                        <siglum rend="smcaps">pope2</siglum></wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_526-02" target="#tln_1536">
             <label display="all(invisible)">1536</label>
-            <app><lem>Land-seruice</lem>] <appPart><rdg type="replace">land-sight</rdg>
+            <app><lem>for the Land-seruice</lem>] <appPart><rdg type="replace">the land-sight</rdg>
                     <wit><siglum rend="smcaps">han</siglum></wit></appPart></app>
         </note>
 
