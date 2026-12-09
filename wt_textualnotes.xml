@@ -5472,15 +5472,15 @@
         <note type="textual" xml:id="tn_446-01" target="#tln_1285">
             <label>1285</label>
             <app><lem>limit</lem>] <appPart><rdg type="replace">limbs</rdg>
-                    <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">pope2</siglum>, <siglum
-                            rend="smcaps">han</siglum></wit></appPart></app>
+                    <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">rowe3</siglum></wit>
+            </appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_446-02" target="#tln_1285">
             <label display="all(invisible)">1285</label>
-            <app><lem>Now</lem>] <appPart><rdg type="replace">And now</rdg>
-                    <wit><siglum rend="smcaps">pope</siglum>, <siglum rend="smcaps"
-                        >han</siglum></wit></appPart></app>
+            <app><lem>limit. Now</lem>] <appPart><rdg type="replace">limbs. And now</rdg>
+                    <wit><siglum rend="smcaps">pope</siglum>, <siglum rend="smcaps">han</siglum></wit>
+            </appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_447-01" target="#tln_1288">
