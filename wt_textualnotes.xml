@@ -4839,7 +4839,7 @@
 
         <note type="textual" xml:id="tn_390-01" target="#tln_1110">
             <label>1110</label>
-            <app><lem>more</lem>] <appPart><rdg type="replace">much</rdg>
+            <app><lem>more mercy) to it</lem>] <appPart><rdg type="replace">much mercy) to its</rdg>
                     <wit><siglum>F2</siglum>&sigrange;<siglum rend="smcaps"
                     >pope2</siglum></wit></appPart></app>
         </note>
@@ -4847,11 +4847,10 @@
         <note type="textual" xml:id="tn_390-02" target="#tln_1110">
             <label display="all(invisible)">1110</label>
             <app><lem>it</lem>] <appPart><rdg type="replace">its</rdg>
-                    <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">oxf1</siglum>
-                            (&minus;<siglum rend="smcaps">wh</siglum>, <siglum rend="smcaps"
-                            >stau</siglum>), <siglum rend="smcaps">sig</siglum>, <siglum
-                            rend="smcaps">pen2</siglum>, <siglum rend="smcaps"
-                    >bev4</siglum></wit></appPart></app>
+                    <wit><siglum>theo1</siglum>&sigrange;<siglum rend="smcaps">oxf1</siglum>
+                            (&minus;<siglum rend="smcaps">wh</siglum>, <siglum rend="smcaps">stau</siglum>), 
+                        <siglum rend="smcaps">sig</siglum>, <siglum rend="smcaps">pen2</siglum>, 
+                        <siglum rend="smcaps">bev4</siglum></wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_391" target="#tln_1114">
