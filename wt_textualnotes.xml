@@ -5511,16 +5511,13 @@
 
         <note type="textual" xml:id="tn_448-01" target="#tln_1296">
             <label>1296</label>
-            <app>
-                <appPart>
-                    <rdg type="insert">
-                        <head>SCENE III.</head>
-                    </rdg>
+            <app><lem>Lord.</lem>] <appPart><rdg type="replace"><head>SCENE III.</head>
+                        <stage type="enter">
+                            <hi rend="italic">Enter Dion and Cleomines.</hi></stage>
+                        <speaker> Lord.</speaker></rdg>
                     <wit><siglum rend="smcaps">pope</siglum>, <siglum rend="smcaps">han</siglum>,
-                            <siglum rend="smcaps">warb</siglum>, <siglum rend="smcaps"
-                        >john</siglum></wit>
-                </appPart>
-            </app>
+                            <siglum rend="smcaps">warb</siglum>, <siglum rend="smcaps">john</siglum></wit>
+            </appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_448-02" target="#tln_1296">
@@ -5532,9 +5529,10 @@
                             <hi rend="italic">Enter Dion and Cleomines.</hi>
                         </stage>
                     </rdg>
-                    <wit><siglum>F2</siglum>&sigrange;<siglum rend="smcaps">john2</siglum>,
-                            <siglum>v1773</siglum>&sigrange;<siglum rend="smcaps"
-                        >rann</siglum></wit>
+                    <wit><siglum>F2</siglum>&sigrange;<siglum rend="smcaps">theo4</siglum>
+                        (&minus;<siglum rend="smcaps">pope</siglum>, <siglum rend="smcaps">han</siglum>,
+                        <siglum rend="smcaps">warb</siglum>), <siglum>v1773</siglum>&sigrange;
+                        <siglum rend="smcaps">rann</siglum></wit>
                 </appPart>
             </app>
         </note>
