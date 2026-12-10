@@ -5522,13 +5522,10 @@
 
         <note type="textual" xml:id="tn_448-02" target="#tln_1296">
             <label display="all(invisible)">1296</label>
-            <app>
-                <appPart>
-                    <rdg type="insert">
+            <app><lem>Lord.</lem>] <appPart><rdg type="replace">
                         <stage type="enter">
-                            <hi rend="italic">Enter Dion and Cleomines.</hi>
-                        </stage>
-                    </rdg>
+                            <hi rend="italic">Enter Dion and Cleomines.</hi></stage>
+                        <speaker> Lord.</speaker></rdg>
                     <wit><siglum>F2</siglum>&sigrange;<siglum rend="smcaps">theo4</siglum>
                         (&minus;<siglum rend="smcaps">pope</siglum>, <siglum rend="smcaps">han</siglum>,
                         <siglum rend="smcaps">warb</siglum>), <siglum>v1773</siglum>&sigrange;
