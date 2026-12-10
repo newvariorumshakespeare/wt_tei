@@ -5620,7 +5620,9 @@
 
         <note type="textual" xml:id="tn_457-01" target="#tln_1322">
             <label>1322</label>
-            <app><lem>Sessions</lem>] <appPart><rdg type="replace">Session</rdg>
+            <app><lem>The Sessions</lem>] <appPart><rdg type="replace"><stage type="enter">
+                            <hi rend="italic">Enter Servant.</hi> 
+            </stage>The Session</rdg>
                     <wit><siglum rend="smcaps">theo1</siglum>&sigrange;<siglum rend="smcaps"
                             >rann</siglum> (&minus;<siglum rend="smcaps">cap</siglum>), <siglum
                             rend="smcaps">dyce2</siglum>, <siglum rend="smcaps"
@@ -5636,7 +5638,7 @@
                             <hi rend="italic">Enter Servant.</hi>
                         </stage>
                     </rdg>
-                    <wit><siglum rend="smcaps">rowe1</siglum>&plus; (<hi rend="italic"
+                    <wit><siglum rend="smcaps">rowe1</siglum> <hi rend="italic">etc.</hi> (<hi rend="italic"
                         >subst.</hi>)</wit>
                 </appPart>
             </app>
