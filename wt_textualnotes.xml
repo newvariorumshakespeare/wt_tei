@@ -5638,8 +5638,10 @@
                             <hi rend="italic">Enter Servant.</hi>
                         </stage>
                     </rdg>
-                    <wit><siglum rend="smcaps">rowe1</siglum>&plus; (<hi rend="italic"
-                        >subst.</hi>)</wit>
+                    <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;<siglum rend="smcaps">pope2</siglum>, 
+                        <siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">mal</siglum>&sigrange;
+                        <siglum rend="smcaps">bev4</siglum> (&minus;<siglum rend="smcaps">dyce2</siglum>,
+                        <siglum rend="smcaps">hud2</siglum>)(<hi rend="italic">subst.</hi>)</wit>
                 </appPart>
             </app>
         </note>
