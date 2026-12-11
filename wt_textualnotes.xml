@@ -5905,14 +5905,14 @@
 
         <note type="textual" xml:id="tn_476-01" target="#tln_1378">
             <label>1378</label>
-            <app><lem>to</lem>] <appPart><rdg type="replace">of</rdg>
+            <app><lem>to Crowes, thy</lem>] <appPart><rdg type="replace">of Crowes, the</rdg>
                     <wit><siglum>F4</siglum></wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_476-02" target="#tln_1378">
             <label display="all(invisible)">1378</label>
             <app><lem>thy</lem>] <appPart><rdg type="replace">the</rdg>
-                    <wit><siglum>F2</siglum>&sigrange;<siglum>F4</siglum></wit></appPart></app>
+                    <wit><siglum>F2</siglum>, <siglum>F3</siglum></wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_477" target="#tln_1388">
