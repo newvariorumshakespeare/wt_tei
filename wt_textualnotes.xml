@@ -5755,11 +5755,10 @@
             <app>
                 <appPart>
                     <rdg type="insert">
-                        <head>SCENE V.</head>
+                        <head>SCENE V.</head> <stage type="enter"><hi rend="italic">Enter</hi> Paulina.</stage>
                     </rdg>
                     <wit><siglum rend="smcaps">pope</siglum>, <siglum rend="smcaps">han</siglum>,
-                            <siglum rend="smcaps">warb</siglum>, <siglum rend="smcaps"
-                        >john</siglum></wit>
+                            <siglum rend="smcaps">warb</siglum>, <siglum rend="smcaps">john</siglum></wit>
                 </appPart>
             </app>
         </note>
@@ -5771,8 +5770,9 @@
                     <rdg type="insert">
                         <stage type="enter"><hi rend="italic">Enter</hi> Paulina.</stage>
                     </rdg>
-                    <wit><siglum rend="smcaps">rowe1</siglum>&plus; (<hi rend="italic"
-                        >subst.</hi>)</wit>
+                    <wit><siglum rend="smcaps">rowe1</siglum>&plus; (&minus;<siglum rend="smcaps">pope</siglum>, 
+                        <siglum rend="smcaps">han</siglum>, <siglum rend="smcaps">warb</siglum>, <siglum rend="smcaps">john</siglum>) 
+                        (<hi rend="italic">subst.</hi>)</wit>
                 </appPart>
             </app>
         </note>
