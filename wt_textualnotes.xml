@@ -5655,7 +5655,8 @@
 
         <note type="textual" xml:id="tn_459-01" target="#tln_1331">
             <label>1331</label>
-            <app><lem>now there?</lem>] <appPart><rdg type="replace">now? There!</rdg>
+            <app><lem>now there?</lem>] <appPart><rdg type="replace">now? There! 
+                        <stage type="description">Her. <hi rend="italic">faints.</hi></stage></rdg>
                     <wit><siglum rend="smcaps">john</siglum></wit></appPart></app>
         </note>
 
@@ -5666,8 +5667,8 @@
                     <rdg type="insert">
                         <stage type="description">Her. <hi rend="italic">faints.</hi></stage>
                     </rdg>
-                    <wit><siglum rend="smcaps">rowe1</siglum> &plus; (<hi rend="italic"
-                        >subst.</hi>)</wit>
+                    <wit><siglum rend="smcaps">rowe1</siglum>&plus; (&minus;<siglum rend="smcaps">john</siglum>) 
+                        (<hi rend="italic">subst.</hi>)</wit>
                 </appPart>
             </app>
         </note>
