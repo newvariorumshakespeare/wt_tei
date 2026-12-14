@@ -868,13 +868,12 @@
         <note type="textual" xml:id="tn_70-02" target="#tln_187">
             <label display="all(invisible)">187</label>
             <app><lem>become</lem>] <appPart><rdg type="replace">becomes</rdg>
-                    <wit><siglum rend="smcaps">rowe3</siglum>&sigrange;<siglum rend="smcaps"
-                            >pope2</siglum></wit></appPart></app>
+                    <wit><siglum rend="smcaps">rowe3</siglum></wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_70-03" target="#tln_187">
             <label display="all(invisible)">187</label>
-            <app><lem>Agent:</lem>] <appPart><rdg type="replace">&swdash;?</rdg>
+            <app><lem>become the Agent:</lem>] <appPart><rdg type="replace">becomes the Agent?</rdg>
                     <wit><siglum rend="smcaps">pope</siglum></wit></appPart></app>
         </note>
 
