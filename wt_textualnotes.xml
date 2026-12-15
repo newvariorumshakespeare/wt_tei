@@ -1197,12 +1197,12 @@
         <note type="textual" xml:id="tn_92-02" target="#tln_226">
             <label display="all(invisible)">226</label>
             <app><lem>
-                    <hi rend="italic">Leo.</hi> What cheere? how is't with you, best</lem>] 
+                    <hi rend="italic">Leo.</hi> What cheere? how is’t with you, best</lem>] 
                 <appPart><rdg type="replace">
-                        <hi rend="italic">Leo.</hi> What cheere? how is't with you, my best</rdg>
+                        <hi rend="italic">Leo.</hi> What cheere? how is’t with you, my best</rdg>
                     <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;
                         <siglum rend="smcaps">pope2</siglum></wit></appPart>;
-                <appPart><rdg type="replace">What cheere? how is't with you, my best</rdg>
+                <appPart><rdg type="replace">What cheere? how is’t with you, my best</rdg>
                     <wit><siglum rend="smcaps">han</siglum></wit>
                 </appPart>
             </app>
