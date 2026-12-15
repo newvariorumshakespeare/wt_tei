@@ -1111,7 +1111,7 @@
                     <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">rowe3</siglum>, 
                         <siglum rend="smcaps">theo1</siglum>&sigrange;
                         <siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">rann</siglum>&plus; 
-                        (&minus;<siglum rend="smcaps">stau</siglum></wit></appPart>;
+                        (&minus;<siglum rend="smcaps">stau</siglum>)</wit></appPart>;
                 <appPart>
                     <rdg type="replace">vnreall? Thou coactiue</rdg>
                     <wit><siglum>pope</siglum></wit></appPart> 
