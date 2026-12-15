@@ -1077,28 +1077,45 @@
             <app><lem>not</lem>] <appPart><rdg type="replace">not be</rdg>
                     <wit><siglum>F2</siglum>&sigrange;<siglum rend="smcaps">theo2</siglum>, <siglum
                             rend="smcaps">warb</siglum>&sigrange;<siglum rend="smcaps"
-                            >john2</siglum></wit></appPart>; <appPart><rdg type="replace">not to
-                        be</rdg>
+                            >john2</siglum></wit></appPart>; 
+                <appPart><rdg type="replace">not to be</rdg>
                     <wit><siglum rend="smcaps">han</siglum></wit></appPart></app>
         </note>
 
-        <note type="textual" xml:id="tn_85" target="#tln_215" targetEnd="#tln_218">
-            <label>215–18</label>
-            <app><lem>held&hellip;nothing.</lem>] <appPart><rdg type="replace"
-                        >held?&verbar;Communicat’st with dreams?—How! can this be?—&verbar;With
-                        what’s unreal thou coactive art,&verbar;And fellow’st nothing?</rdg>
+        <note type="textual" xml:id="tn_85" target="#tln_215">
+            <label>215</label>
+            <app><lem>held,</lem>] <appPart><rdg type="replace">held?</rdg>
                     <wit><siglum rend="smcaps">stau</siglum></wit></appPart></app>
         </note>
-
-        <note type="textual" xml:id="tn_86" target="#tln_216" targetEnd="#tln_217">
-            <label>216–17</label>
-            <app><lem>be?)&hellip;vnreall:</lem>] <appPart><rdg type="replace"
-                        >&swdash;?)&hellip;&swdash;,</rdg>
-                    <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">rowe3</siglum>, <siglum
-                            rend="smcaps">theo1</siglum>&sigrange;<siglum rend="smcaps"
-                        >cap</siglum>, <siglum rend="smcaps">rann</siglum>&plus;</wit></appPart>;
-                        <appPart><rdg type="replace">&swdash;&caret; &caret;&hellip;&swdash;?</rdg>
-                    <wit><siglum rend="smcaps">pope</siglum></wit></appPart></app>
+        
+        <note type="textual" xml:id="tn_86-01" target="#tln_216">
+            <label>216</label>
+            <app><lem>Dreames (how can this be?)</lem>] <appPart>
+                    <rdg type="replace">dreams?—How! can this be?—</rdg>
+                    <wit><siglum>stau</siglum></wit></appPart>;
+                <appPart>
+                    <rdg type="replace">Dreames (how can this be</rdg>
+                    <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">rowe3</siglum>, 
+                        <siglum rend="smcaps">theo1</siglum>&sigrange;
+                        <siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">rann</siglum>&plus; 
+                            (&minus;<siglum rend="smcaps">stau</siglum></wit></appPart></app>
+        </note>
+        
+        <note type="textual" xml:id="tn_86-02" target="#tln_217">
+            <label>217</label>
+            <app><lem>vnreall: thou coactiue</lem>] <appPart>
+                    <rdg type="replace">unreal thou coactive</rdg>
+                    <wit><siglum>stau</siglum></wit></appPart>;
+                <appPart>
+                    <rdg type="replace">vnreall, thou coactiue</rdg>
+                    <wit><siglum>F3</siglum>&sigrange;<siglum rend="smcaps">rowe3</siglum>, 
+                        <siglum rend="smcaps">theo1</siglum>&sigrange;
+                        <siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">rann</siglum>&plus; 
+                        (&minus;<siglum rend="smcaps">stau</siglum></wit></appPart>;
+                <appPart>
+                    <rdg type="replace">vnreall? Thou coactiue</rdg>
+                    <wit><siglum>pope</siglum></wit></appPart> 
+            </app>
         </note>
 
         <note type="textual" xml:id="tn_87-01" target="#tln_218">
@@ -1109,8 +1126,11 @@
 
         <note type="textual" xml:id="tn_87-02" target="#tln_218">
             <label display="all(invisible)">218</label>
-            <app><lem>nothing</lem>] <appPart><rdg type="replace">nothings</rdg>
-                    <wit><siglum rend="smcaps">han</siglum></wit></appPart></app>
+            <app><lem>nothing.</lem>] <appPart><rdg type="replace">nothings.</rdg>
+                    <wit><siglum rend="smcaps">han</siglum></wit></appPart>;
+                <appPart><rdg type="replace">nothing?</rdg>
+                    <wit><siglum rend="smcaps">stau</siglum></wit></appPart>
+            </app>
         </note>
 
         <note type="textual" xml:id="tn_88" target="#tln_220">
