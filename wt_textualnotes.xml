@@ -1179,7 +1179,7 @@
             <app><lem><hi rend="italic">Leo.</hi></lem>] <appPart><rdgDesc><hi rend="italic"
                             >Om.</hi></rdgDesc>
                     <wit><siglum>m<hi rend="smcaps">tby</hi>2</siglum>
-                        <hi rend="italic">conj.</hi>, <siglum rend="smcaps">han</siglum>, <siglum
+                        <hi rend="italic">conj.</hi>, <siglum
                             rend="smcaps">cap</siglum>, <siglum rend="smcaps"
                             >rann</siglum>&sigrange;<siglum rend="smcaps">sing1</siglum>, <siglum
                             rend="smcaps">dyce1</siglum>, <siglum rend="smcaps">wh1</siglum>,
@@ -1196,10 +1196,16 @@
 
         <note type="textual" xml:id="tn_92-02" target="#tln_226">
             <label display="all(invisible)">226</label>
-            <app><lem>best</lem>] <appPart><rdg type="replace">my best</rdg>
-                    <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;<siglum rend="smcaps"
-                            >pope2</siglum>, <siglum rend="smcaps"
-                >han</siglum></wit></appPart></app>
+            <app><lem>
+                    <hi rend="italic">Leo.</hi> What cheere? how is't with you, best</lem>] 
+                <appPart><rdg type="replace">
+                        <hi rend="italic">Leo.</hi> What cheere? how is't with you, my best</rdg>
+                    <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;
+                        <siglum rend="smcaps">pope2</siglum></wit></appPart>;
+                <appPart><rdg type="replace">What cheere? how is't with you, my best</rdg>
+                    <wit><siglum rend="smcaps">han</siglum></wit>
+                </appPart>
+            </app>
         </note>
 
         <note type="textual" xml:id="tn_92-03" target="#tln_226">
