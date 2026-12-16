@@ -1493,8 +1493,8 @@
                             >cap</siglum>&sigrange;<siglum rend="smcaps">cam3</siglum>, 
                         <siglum rend="smcaps">rid</siglum>, <siglum rend="smcaps">kit1</siglum>&sigrange;
                         <siglum rend="smcaps">alex</siglum>, <siglum rend="smcaps">sis</siglum>, 
-                        <siglum rend="smcaps">pel1</siglum>&plus; (&minus;
-                        <siglum rend="smcaps">oxf2</siglum>)</wit></appPart></app>
+                        <siglum rend="smcaps">pel1</siglum>&plus;
+                        (&minus;<siglum rend="smcaps">oxf2</siglum>)</wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_119-01" target="#tln_285" targetEnd="#tln_288">
