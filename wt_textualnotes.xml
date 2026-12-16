@@ -1483,29 +1483,37 @@
                     <wit><siglum rend="smcaps">han</siglum></wit></appPart></app>
         </note>
 
-        <note type="textual" xml:id="tn_118" target="#tln_284" targetEnd="#tln_285">
-            <label>284–5</label>
-            <app><lem>it:&hellip;South,</lem>] <appPart><rdg type="replace"
-                        >&swdash;.&hellip;&swdash;.</rdg>
-                    <wit><siglum rend="smcaps">john</siglum></wit></appPart>; <appPart><rdg
-                        type="replace">&swdash;,&hellip;&swdash;:</rdg>
+        <note type="textual" xml:id="tn_118" target="#tln_284">
+            <label>284</label>
+            <app><lem>it:</lem>] <appPart><rdg type="replace">it.</rdg>
+                    <wit><siglum rend="smcaps">john</siglum></wit></appPart>; 
+                <appPart><rdg type="replace">it,</rdg>
                     <wit><siglum>m<hi rend="smcaps">tby</hi>2</siglum>
                         <hi rend="italic">conj.</hi>, <siglum rend="smcaps"
-                            >cap</siglum>&sigrange;<siglum rend="smcaps">cam3</siglum>, <siglum
-                            rend="smcaps">kit1</siglum>&sigrange;<siglum rend="smcaps"
-                        >alex</siglum>, <siglum rend="smcaps">pel1</siglum>&plus; (&minus;<siglum
-                            rend="smcaps">oxf2</siglum>)</wit></appPart>; <appPart><rdg
-                        type="replace">&swdash;,&hellip;&swdash;,</rdg>
-                    <wit><siglum rend="smcaps">rid</siglum>, <siglum rend="smcaps"
-                        >sis</siglum></wit></appPart></app>
+                            >cap</siglum>&sigrange;<siglum rend="smcaps">cam3</siglum>, 
+                        <siglum rend="smcaps">rid</siglum>, <siglum rend="smcaps">kit1</siglum>&sigrange;
+                        <siglum rend="smcaps">alex</siglum>, <siglum rend="smcaps">sis</siglum>, 
+                        <siglum rend="smcaps">pel1</siglum>&plus; (&minus;
+                        <siglum rend="smcaps">oxf2</siglum>)</wit></appPart></app>
         </note>
 
-        <note type="textual" xml:id="tn_119" target="#tln_285" targetEnd="#tln_288">
+        <note type="textual" xml:id="tn_119-01" target="#tln_285" targetEnd="#tln_288">
             <label>285–8</label>
-            <app><lem>From&hellip;baggage:</lem>] <appPart><rdgDesc><hi rend="italic"
-                        >Om.</hi></rdgDesc>
+            <app><lem>From&hellip;on’s</lem>] <appPart><rdg type="replace">many thousand of’s</rdg>
                     <wit><siglum rend="smcaps">warb</siglum> (<hi rend="italic">lining</hi> 288–9
                         Many&hellip;not.&verbar;How now, boy?)</wit></appPart></app>
+        </note>
+        
+        <note type="textual" xml:id="tn_119-02" target="#tln_285">
+            <label>285</label>
+            <app><lem>South,</lem>] <appPart><rdg type="replace">South.</rdg>
+                    <wit><siglum rend="smcaps">john</siglum></wit></appPart>; 
+                <appPart><rdg type="replace">South:</rdg>
+                    <wit><siglum>m<hi rend="smcaps">tby</hi>2</siglum>
+                        <hi rend="italic">conj.</hi>, <siglum rend="smcaps">cap</siglum>&sigrange;
+                        <siglum rend="smcaps">cam3</siglum>, <siglum rend="smcaps">kit1</siglum>&sigrange;
+                        <siglum rend="smcaps">alex</siglum>,  <siglum rend="smcaps">pel1</siglum>
+                        &plus; (&minus;<siglum rend="smcaps">oxf2</siglum>)</wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_120" target="#tln_288">
