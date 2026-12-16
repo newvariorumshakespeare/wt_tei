@@ -1196,8 +1196,7 @@
 
         <note type="textual" xml:id="tn_92-02" target="#tln_226">
             <label display="all(invisible)">226</label>
-            <app><lem>
-                    <hi rend="italic">Leo.</hi> What cheere? how is’t with you, best</lem>] 
+            <app><lem>Leo. What cheere? how is’t with you, best</lem>] 
                 <appPart><rdg type="replace">
                         <hi rend="italic">Leo.</hi> What cheere? how is’t with you, my best</rdg>
                     <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;
