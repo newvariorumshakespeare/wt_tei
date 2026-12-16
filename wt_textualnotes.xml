@@ -1427,12 +1427,14 @@
             <app><appPart><rdg type="insert"><stage type="description"><hi rend="italic">Aside,
                                 observing</hi> Her.</stage></rdg>
                     <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;<siglum rend="smcaps"
-                            >theo4</siglum></wit></appPart>; <appPart><rdgDesc><hi rend="italic">the
+                            >theo4</siglum></wit></appPart>; 
+                <appPart><rdgDesc><hi rend="italic">the
                             same, subst., marking aside from</hi>
                         <ref targType="lb" target="#tln_261">261</ref> you:</rdgDesc>
-                    <wit><siglum rend="smcaps">cap</siglum></wit></appPart>; <appPart><rdgDesc><hi
+                    <wit><siglum rend="smcaps">cap</siglum></wit></appPart>; 
+                <appPart><rdgDesc><hi
                             rend="italic">the same, subst., or no SD, marking aside from</hi>
-                        <ref targType="lb" target="#tln_2170">262</ref> Sky.</rdgDesc>
+                        <ref targType="lb" target="#tln_262">262</ref> Sky.</rdgDesc>
                     <wit><siglum rend="smcaps">john</siglum>,
                     <siglum>v1773</siglum>&plus;</wit></appPart></app>
         </note>
