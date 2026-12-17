@@ -1892,33 +1892,49 @@
 
         <note type="textual" xml:id="tn_153" target="#tln_380">
             <label>380</label>
-            <app><lem>Laughter</lem>] <appPart><rdg type="replace">laughing</rdg>
-                    <wit><siglum rend="smcaps">glo</siglum>, <siglum rend="smcaps"
-                        >wh2</siglum></wit></appPart></app>
+            <app><lem>Laughter, with a sigh? (a Note infallible</lem>] 
+                <appPart><rdg type="replace">laughing, with a sigh? (a Note infallible</rdg>
+                    <wit><siglum rend="smcaps">glo</siglum></wit></appPart>;
+            <appPart><rdg type="replace">laughing, with a sigh? a Note infallible</rdg>
+                <wit><siglum rend="smcaps">wh2</siglum></wit></appPart>;
+            <appPart><rdg type="replace">Laughter, with a sigh; a Note infallible</rdg>
+                <wit><siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">cam3</siglum>, 
+                    <siglum rend="smcaps">sis</siglum>, <siglum rend="smcaps">ard2</siglum>, 
+                    <siglum rend="smcaps">sig</siglum>, <siglum rend="smcaps">evns</siglum>, 
+                    <siglum rend="smcaps">bev</siglum></wit></appPart>;
+                <appPart><rdg type="replace">Laughter, with a sigh? a Note infallible</rdg>
+                    <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;<siglum rend="smcaps">john2</siglum>, 
+                        <siglum rend="smcaps">v1773</siglum>&sigrange;<siglum rend="smcaps">knt2</siglum>, 
+                        <siglum rend="smcaps">hud1</siglum>, <siglum rend="smcaps">sing2</siglum>&sigrange;
+                        <siglum rend="smcaps">wh1</siglum>, <siglum rend="smcaps">hal</siglum>, 
+                        <siglum rend="smcaps">cam1</siglum>, <siglum rend="smcaps">dyce2</siglum>&sigrange;
+                        <siglum rend="smcaps">del4</siglum>, <siglum rend="smcaps">irv</siglum>, 
+                        <siglum rend="smcaps">bul</siglum>&sigrange;<siglum rend="smcaps">ard1</siglum>, 
+                        <siglum rend="smcaps">kit1</siglum>, <siglum rend="smcaps">alex</siglum>, 
+                        <siglum rend="smcaps">pel1</siglum>, <siglum rend="smcaps">pen2</siglum>, 
+                        <siglum rend="smcaps">oxf2</siglum></wit></appPart>  
+               </app>
         </note>
 
-        <note type="textual" xml:id="tn_154" target="#tln_380" targetEnd="#tln_381">
-            <label>380–1</label>
-            <app><lem>sigh? (a&hellip;Honestie)</lem>] <appPart><rdg type="lem">&swdash;</rdg>
-                    <wit><siglum>Ff</siglum>, <siglum rend="smcaps">col</siglum>, <siglum
-                            rend="smcaps">stau</siglum>, <siglum rend="smcaps">del2</siglum>,
-                            <siglum rend="smcaps">glo</siglum>, <siglum rend="smcaps">ktly</siglum>,
-                            <siglum rend="smcaps">hud2</siglum>, <siglum rend="smcaps"
-                        >oxf1</siglum>, <siglum rend="smcaps">cln2</siglum></wit></appPart>;
-                        <appPart><rdg type="replace">&swdash;; &caret;
-                        &swdash;&hellip;&swdash;?</rdg>
-                    <wit><siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">cam3</siglum>,
-                            <siglum rend="smcaps">sis</siglum>, <siglum rend="smcaps">ard2</siglum>,
-                            <siglum rend="smcaps">sig</siglum>, <siglum rend="smcaps">evns</siglum>,
-                            <siglum rend="smcaps">bev</siglum></wit></appPart>; <appPart><rdg
-                        type="replace">&swdash;? &caret; &swdash;&hellip;&swdash;:</rdg>
-                    <wit><siglum rend="smcaps">rowe1</siglum>
-                        <hi rend="italic">etc.</hi></wit></appPart></app>
+        <note type="textual" xml:id="tn_154" target="#tln_381">
+            <label>381</label>
+            <app><lem>Honestie)</lem>] 
+                  <appPart><rdg type="replace">Honestie:</rdg>
+                      <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;<siglum rend="smcaps">john2</siglum>, 
+                              <siglum rend="smcaps">v1773</siglum>&sigrange;<siglum rend="smcaps">knt2</siglum>, 
+                              <siglum rend="smcaps">hud1</siglum>, <siglum rend="smcaps">sing2</siglum>&sigrange;
+                              <siglum rend="smcaps">wh1</siglum>, <siglum rend="smcaps">hal</siglum>, 
+                              <siglum rend="smcaps">cam1</siglum>, <siglum rend="smcaps">dyce2</siglum>&sigrange;
+                              <siglum rend="smcaps">del4</siglum>, <siglum rend="smcaps">irv</siglum>, 
+                              <siglum rend="smcaps">bul</siglum>&sigrange;<siglum rend="smcaps">ard1</siglum>, 
+                              <siglum rend="smcaps">kit1</siglum>, <siglum rend="smcaps">alex</siglum>, 
+                              <siglum rend="smcaps">pel1</siglum>, <siglum rend="smcaps">pen2</siglum>, 
+                              <siglum rend="smcaps">oxf2</siglum></wit></appPart></app>
         </note>
 
         <note type="textual" xml:id="tn_155" target="#tln_381">
             <label>381</label>
-            <app><lem>on</lem>] <appPart><rdg type="replace">and</rdg>
+            <app><lem>foot on</lem>] <appPart><rdg type="replace">foot and</rdg>
                     <wit><siglum rend="smcaps">blair</siglum></wit></appPart></app>
         </note>
 
