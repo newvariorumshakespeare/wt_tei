@@ -1922,7 +1922,7 @@
                 <appPart><rdg type="replace">Honestie?</rdg>
                     <wit><siglum rend="smcaps">cap</siglum>, <siglum rend="smcaps">cam3</siglum>, 
                         <siglum rend="smcaps">sis</siglum>, <siglum rend="smcaps">ard2</siglum>, 
-                        <siglum rend="smcaps">sig</siglum>, <siglum rend="smcaps">evns</siglum>&sigrange;
+                        <siglum rend="smcaps">sig</siglum>, <siglum rend="smcaps">evns</siglum>,
                         <siglum rend="smcaps">bev</siglum></wit></appPart>;
                   <appPart><rdg type="replace">Honestie:</rdg>
                       <wit><siglum rend="smcaps">rowe1</siglum>&sigrange;<siglum rend="smcaps">john2</siglum>, 
