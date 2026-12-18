@@ -2082,23 +2082,21 @@
 
         <note type="textual" xml:id="tn_169" target="#tln_421" targetEnd="#tln_423">
             <label>421–3</label>
-            <app><lem>Honorable.)&hellip;rot:</lem>] <appPart><rdg type="replace"
-                            >honourable.&verbar;<hi rend="italic">Leo.</hi> I’ve lov’d thee.—Make’t
+            <app><lem>Honorable.)&hellip;rot:</lem>] 
+                <appPart><rdg type="replace">honourable.&verbar;<hi rend="italic">Leo.</hi> I’ve lov’d thee.—Make’t
                         thy Question, and go rot:</rdg>
-                    <wit><ref targType="bibl" target="#b_nich1817"><name type="app"
-                            >theobald</name></ref> (1729) <hi rend="italic">conj. in</hi>
-                        <ref targType="bibl" target="#b_nich1817"><name type="app"
-                            >nichols</name></ref> (1817, 2:359), <siglum rend="smcaps"
-                        >theo</siglum>, <siglum rend="smcaps">warb</siglum>, <siglum rend="smcaps"
-                            >john</siglum>, <siglum>v1773</siglum></wit></appPart>; <appPart><rdg
-                        type="replace">honourable,&caret;&verbar;So lov’d.&verbar;<hi rend="italic"
-                            >Leo.</hi> Make that&hellip;rot:</rdg>
-                    <wit><siglum rend="smcaps">han</siglum></wit></appPart>; <appPart><rdg
-                        type="replace">honourable,—&verbar;<hi rend="italic">Leo.</hi> Make that thy
+                    <wit><ref targType="bibl" target="#b_nich1817"><name type="app">theobald</name></ref> (1729) <hi rend="italic">conj. in</hi>
+                        <ref targType="bibl" target="#b_nich1817"><name type="app">nichols</name></ref> (1817, 2:359), 
+                        <siglum rend="smcaps">theo</siglum>, <siglum rend="smcaps">warb</siglum>, 
+                        <siglum rend="smcaps">john</siglum>, <siglum>v1773</siglum></wit></appPart>; 
+                <appPart><rdg
+                        type="replace">honourable,&verbar;So lov’d.&verbar;<hi rend="italic">Leo.</hi> Make that thy question, and goe rot:</rdg>
+                    <wit><siglum rend="smcaps">han</siglum></wit></appPart>; 
+                <appPart><rdg type="replace">honourable,—&verbar;<hi rend="italic">Leo.</hi> Make that thy
                         question, and go rot! I have lov’d thee.</rdg>
-                    <wit><siglum rend="smcaps">cap</siglum></wit></appPart>; <appPart><rdg
-                        type="replace">honourable!)&verbar;T’have loved the—&verbar;<hi
-                            rend="italic">Leontes.</hi> Make&hellip;rot!</rdg>
+                    <wit><siglum rend="smcaps">cap</siglum></wit></appPart>; 
+                <appPart><rdg type="replace">honourable!)&verbar;T’have loved the—&verbar;
+                        <hi rend="italic">Leontes.</hi> Make that thy question, and goe rot!</rdg>
                     <wit><siglum rend="smcaps">cam3</siglum></wit></appPart></app>
         </note>
 
